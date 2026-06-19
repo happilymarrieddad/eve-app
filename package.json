@@ -16,7 +16,7 @@
     "body-parser": "^1.15.2",
     "client-sessions": "^0.7.0",
     "connect": "3.0.1",
-    "express": "4.13.1",
+    "express": "4.22.0",
     "gulp": "^3.9.1",
     "gulp-babel": "^6.1.2",
     "gulp-concat": "^2.6.0",
